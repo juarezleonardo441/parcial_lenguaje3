@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscripción al Curso</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Formulario de Inscripción</h2>
+        
+        <form id="formCurso" onsubmit="return validarTodo(event)">
+            <div class="grupo">
+                <label>Nombre y Apellido:</label>
+                <input type="text" id="nombre">
+                <div id="errNombre" class="error"></div>
+            </div>
+
+            <div class="grupo">
+                <label>DNI:</label>
+                <input type="text" id="dni">
+                <div id="errDni" class="error"></div>
+            </div>
+
+            <div class="grupo">
+                <label>Fecha de Nacimiento:</label>
+                <input type="date" id="fechaNac">
+                <div id="errFecha" class="error"></div>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Formulario</button>
+        </form>
+
+        <div id="msgExito"></div>
+
+        <hr>
+
+        <h3>Preguntas </h3>
+        <button onclick="hacerPreguntas()" class="btn-preguntas">Responder Preguntas</button>
+        <div id="Preguntas"></div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
